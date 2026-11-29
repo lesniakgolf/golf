@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Golf Games</title>
+  <meta name="theme-color" content="#1f6f43">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Golf Games">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #1f6f43; overflow: hidden; }
+    body { padding-top: env(safe-area-inset-top); box-sizing: border-box; }
+    iframe { display: block; width: 100%; height: 100%; border: 0; background: #f4f7f5; }
+    .msg { color: #fff; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 40px 24px; text-align: center; }
+  </style>
+</head>
+<body>
+  <script>
+    // ▼▼▼ Paste your Apps Script web app link here (the one ending in /exec) ▼▼▼
+    const APP_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+    // ▲▲▲
+
+    if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(APP_URL)) {
+      document.body.innerHTML = '<div class="msg">⛳ Almost there.<br>Open <b>index.html</b> and paste your Apps Script web app link (ending in /exec) into APP_URL.</div>';
+    } else {
+      const f = document.createElement('iframe');
+      f.src = APP_URL;
+      f.title = 'Golf Games';
+      f.allow = 'camera; clipboard-write';
+      document.body.appendChild(f);
+    }
+  </script>
+</body>
+</html>
